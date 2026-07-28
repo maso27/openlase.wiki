@@ -35,8 +35,10 @@ It will complain about Qt5 and Qt5 components.  That's okay, it just won't build
 
 Scroll through the cmake output and make sure it found everything it was looking for. Once verified run the following.:
 
-`make -j4`
-`sudo make install`
-`sudo ldconfig`
+```
+make -j4
+sudo make install
+sudo ldconfig
+```
 
 You should once again scroll through the output to verify everything built.
